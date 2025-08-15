@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#000000">
+
+   <!-- Top Bar -->
+   <RelativeLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content">
+
+      <ImageView
+          android:id="@+id/menuButton"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_alignParentEnd="true"
+          android:src="@drawable/more_option"
+          android:layout_margin="10dp"
+          android:clickable="true"
+          android:focusable="true" />
+   </RelativeLayout>
+
+   <!-- Search Field -->
+   <EditText
+       android:id="@+id/city"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:hint="Search for a city"
+       android:textColorHint="#AAAAAA"
+       android:textColor="#FFFFFF"
+       android:background="@drawable/edittext_background"
+       android:padding="12dp"
+       android:drawableStart="@drawable/ic_search_24"
+       android:drawablePadding="8dp"
+       android:imeOptions="actionDone"
+       android:inputType="text" />
+
+   <!-- ScrollView for weather cards -->
+   <ScrollView
+       android:layout_width="match_parent"
+       android:layout_height="0dp"
+       android:layout_weight="1"
+       android:overScrollMode="ifContentScrolls"
+       android:fillViewport="true">
+
+      <LinearLayout
+          android:id="@+id/cityContainer"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical"
+          android:layout_marginTop="16dp" />
+   </ScrollView>
+
+</LinearLayout>
